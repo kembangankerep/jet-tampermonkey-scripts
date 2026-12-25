@@ -2,6 +2,8 @@
 // @name         JMS Waybill Outgoing - Quick Filter Buttons
 // @namespace    local.jms.quickfilter
 // @version      3.47
+// @updateURL    https://raw.githubusercontent.com/kembangankerep/jet-tampermonkey-scripts/main/jms-waybill-outgoing-quick-filter.user.js
+// @downloadURL  https://raw.githubusercontent.com/kembangankerep/jet-tampermonkey-scripts/main/jms-waybill-outgoing-quick-filter.user.js
 // @match        https://jms.jntexpress.id/*
 // @run-at       document-idle
 // @grant        none

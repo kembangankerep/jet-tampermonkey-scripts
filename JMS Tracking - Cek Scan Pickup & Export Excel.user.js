@@ -2,6 +2,8 @@
 // @name         JMS Tracking - Cek Scan Pickup & Export Excel
 // @namespace    local.jms.tracking.pickup.checker
 // @version      1.24
+// @updateURL    https://raw.githubusercontent.com/kembangankerep/jet-tampermonkey-scripts/main/jms-tracking-cek-scan-pickup.user.js
+// @downloadURL  https://raw.githubusercontent.com/kembangankerep/jet-tampermonkey-scripts/main/jms-tracking-cek-scan-pickup.user.js
 // @description  Klik item .yl-input-multiple__box satu per satu, tunggu detail Alur Scan benar-benar ter-update sebelum baca Scan Pickup, lalu export ke .xlsx dengan AutoFilter aktif.
 // @match        https://jms.jntexpress.id/app/operatingPlatformIndex/trackingExpress*
 // @run-at       document-idle

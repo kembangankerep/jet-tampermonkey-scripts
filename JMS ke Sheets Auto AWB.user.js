@@ -2,6 +2,8 @@
 // @name         JMS ke Sheets Auto AWB
 // @namespace    https://jms.jntexpress.id/
 // @version      1.3
+// @updateURL    https://raw.githubusercontent.com/kembangankerep/jet-tampermonkey-scripts/main/jms-ke-sheets-auto-awb.user.js
+// @downloadURL  https://raw.githubusercontent.com/kembangankerep/jet-tampermonkey-scripts/main/jms-ke-sheets-auto-awb.user.js
 // @description  Otomatis membaca Bagging, Total AWB, dan Gateway dari JMS lalu mengirim ke Google Sheets.
 // @match        https://jms.jntexpress.id/*
 // @grant        GM_xmlhttpRequest

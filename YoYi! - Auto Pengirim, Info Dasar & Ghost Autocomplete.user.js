@@ -2,6 +2,8 @@
 // @name         YoYi! - Auto Pengirim, Info Dasar & Ghost Autocomplete
 // @namespace    local.yoyi.orderhelper
 // @version      1.9.21
+// @updateURL    https://raw.githubusercontent.com/kembangankerep/jet-tampermonkey-scripts/main/yoyi-auto-pengirim-ghost-autocomplete.user.js
+// @downloadURL  https://raw.githubusercontent.com/kembangankerep/jet-tampermonkey-scripts/main/yoyi-auto-pengirim-ghost-autocomplete.user.js
 // @match        https://yoyi-site.jntexpress.id/*
 // @run-at       document-idle
 // @grant        none

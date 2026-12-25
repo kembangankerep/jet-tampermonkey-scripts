@@ -2,6 +2,8 @@
 // @name         YoYi! - Auto Printer 4BARCODE
 // @namespace    local.yoyi.printer4barcode
 // @version      1.1.0
+// @updateURL    https://raw.githubusercontent.com/kembangankerep/jet-tampermonkey-scripts/main/yoyi-auto-printer-4barcode.user.js
+// @downloadURL  https://raw.githubusercontent.com/kembangankerep/jet-tampermonkey-scripts/main/yoyi-auto-printer-4barcode.user.js
 // @match        https://yoyi-site.jntexpress.id/*
 // @run-at       document-idle
 // @grant        none
